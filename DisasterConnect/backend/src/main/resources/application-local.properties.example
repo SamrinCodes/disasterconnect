@@ -1,0 +1,5 @@
+# Copy this file as application-local.properties and put YOUR values (never upload that copy)
+server.port=8080
+spring.datasource.url=jdbc:mysql://localhost:3306/disasterconnect?createDatabaseIfNotExist=true&allowPublicKeyRetrieval=true&useSSL=false
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD

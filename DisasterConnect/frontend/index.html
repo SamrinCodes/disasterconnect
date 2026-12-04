@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DisasterConnect</title><meta name="theme-color" content="#0B1B33">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>DisasterConnect</h1><span id="net" class="pill"></span><button id="authBtn">Staff login</button></header>
+<main>
+  <section id="loginView" class="card" hidden>
+    <h2>Staff login</h2>
+    <form id="loginForm"><input name="username" placeholder="Username" required><input name="password" type="password" placeholder="Password" required><button>Log in</button></form>
+    <p id="loginMsg" class="muted"></p>
+  </section>
+  <section id="formView" class="card">
+    <h2 id="formTitle">Request assistance</h2>
+    <form id="reqForm">
+      <input name="name" placeholder="Name" required>
+      <input name="phone" type="tel" placeholder="Phone number" required>
+      <select name="type" required><option>Food</option><option>Water</option><option>Medicine</option><option>Shelter</option><option>Rescue</option></select>
+      <input name="location" placeholder="Location or landmark" required>
+      <textarea name="details" rows="3" placeholder="Details: number of people, urgency"></textarea>
+      <button>Send request</button>
+    </form>
+    <p id="msg" class="muted" role="status"></p>
+    <p class="muted"><span id="qCount">0</span> pending on this device <button id="syncBtn" class="ghost">Sync now</button></p>
+  </section>
+  <section id="dashView" class="card" hidden>
+    <h2 id="dashTitle">Requests</h2>
+    <button id="clearBtn" class="ghost" hidden>Delete all resolved</button>
+    <table><tbody id="rows"></tbody></table>
+  </section>
+</main>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
